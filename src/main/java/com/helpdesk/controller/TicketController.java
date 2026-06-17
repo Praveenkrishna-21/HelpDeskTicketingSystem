@@ -12,13 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-/**
- * REST Controller for ticket operations.
- * This class handles HTTP requests and responses for ticket management.
- * @RestController combines @Controller and @ResponseBody, indicating that
- * every method returns a domain object instead of a view.
- * @RequestMapping maps HTTP requests to handler methods.
- */
+
 @CrossOrigin(origins = "*") // Allow cross-origin requests from any domain
 @RestController
 @RequestMapping("/api/tickets") // Base URL for all ticket endpoints
